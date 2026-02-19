@@ -1,0 +1,23 @@
+Fecha			Cobertura de Nubes (%)		Directorio de Origen			                                                Tiempo de procesamiento
+
+2025-08-11 17:57:43	100.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.26-17_30.jpg				237.85121870040894
+2025-08-11 18:01:41	97.8%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.26-14_30.jpg				238.86766076087952
+2025-08-11 18:06:10	15.4%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.01-16_30.jpg				263.7870252132416
+2025-08-11 18:10:22	49.3%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.30-18_00.jpg				252.90938258171082
+2025-08-11 18:14:21	100.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.03-14_30.jpg				236.5042760372162
+2025-08-11 18:18:27	73.4%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.27-17_30.jpg				245.55068612098694
+2025-08-11 18:22:25	100.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.02-18_00.jpg				236.97885274887085
+2025-08-11 18:26:44	33.6%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.01-20_00.jpg				259.06374526023865
+2025-08-11 18:31:22	0.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.31-19_30.jpg				273.58131194114685
+2025-08-11 18:35:20	100.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.02-16_30.jpg				236.72846674919128
+2025-08-11 18:39:51	0.1%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.29-18_30.jpg				270.64074635505676
+2025-08-11 18:44:00	63.3%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.04-17_00.jpg				249.31014347076416
+2025-08-11 18:48:30	4.7%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.01-14_00.jpg				269.0364933013916
+2025-08-11 18:53:02	0.7%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.30-19_00.jpg				269.9897794723511
+2025-08-11 18:57:34	3.6%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.29-17_30.jpg				269.32753467559814
+2025-08-11 19:01:52	33.4%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.29-19_00.jpg				258.1189591884613
+2025-08-11 19:06:26	0.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.31-12_00.jpg				271.99618792533875
+2025-08-11 19:10:24	100.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.28-15_30.jpg				236.371924161911
+2025-08-11 19:14:53	10.8%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.31-16_00.jpg				266.74187898635864
+2025-08-11 19:19:23	5.4%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.06.03-20_00.jpg				269.13145184516907
+2025-08-11 19:24:00	0.0%				/home/cepia7/Cloud Detect Py3.X/Fotos_2025/2025.05.27-19_30.jpg				270.9707179069519
